@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 RUN pip install --no-cache-dir \
     fastapi uvicorn python-multipart \
-    pillow lz4 sm4 pycryptodome \
+    pillow lz4 sm4 pycryptodome brotli tabulate \
     texture2ddecoder etcpak astc-encoder-py \
     attrs fsspec numpy
 
